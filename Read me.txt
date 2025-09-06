@@ -1,0 +1,2 @@
+Tertiary Education Suvey Data cotains in "tracer_study.RData" file
+code to run Descriptive analysis of the data and regression equation (Mincer Equation) in "tracer_study.R"
